@@ -1,7 +1,7 @@
 {
-  "version": "0.10.17-beta",
+  "version": "0.10.18-beta",
   "min_base_version": "0.10.0-beta",
-  "patch_url": "https://raw.githubusercontent.com/Rhadepakreth/turf-wars-updates/main/patch_0.10.17-beta.pck",
-  "sha256": "49b9550e4c80f33b5226b03af2bb9e1f552f6beaa1d35218e6c036f0c89d5423",
-  "size_bytes": 31422852
+  "patch_url": "https://raw.githubusercontent.com/Rhadepakreth/turf-wars-updates/main/patch_0.10.18-beta.pck",
+  "sha256": "fc9caf3c9c10cbed65c227ef2b3640e6111aa7cbd3ef675c23aa56a609423bc5",
+  "size_bytes": 7228480
 }
