@@ -1,7 +1,7 @@
 {
-  "version": "0.10.21-beta",
+  "version": "0.10.22-beta",
   "min_base_version": "0.10.0-beta",
-  "patch_url": "https://raw.githubusercontent.com/Rhadepakreth/turf-wars-updates/main/patch_0.10.21-beta.pck",
-  "sha256": "738290ca81ee39baaae3c0920bff1f5c51c8d35a003c7bef2096b7fc721ef213",
-  "size_bytes": 37519188
+  "patch_url": "https://raw.githubusercontent.com/Rhadepakreth/turf-wars-updates/main/patch_0.10.22-beta.pck",
+  "sha256": "f1be6b12a8594cae9afea94fed47374c6aec0c7e25d94a69e28bfaaada4c9cb4",
+  "size_bytes": 37523256
 }
